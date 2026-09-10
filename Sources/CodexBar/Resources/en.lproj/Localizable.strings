@@ -1550,6 +1550,6 @@
 "%@ (unavailable)" = "%@ (unavailable)";
 "Spending cap, not balance" = "Spending cap, not balance";
 
-"Color pace" = "Color pace";
-"Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Green when usage is behind pace (reserve); red when ahead (risk of running out early).";
+"Color Pace Indicator" = "Color Pace Indicator";
+"Green pace indicator when behind pace, red when ahead of pace (risk of running out early)" = "Green pace indicator when behind pace, red when ahead of pace (risk of running out early)";
 "%@ weekly" = "%@ weekly";

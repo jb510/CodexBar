@@ -1550,6 +1550,6 @@
 "%@ (unavailable)" = "%@ (tidak tersedia)";
 "Spending cap, not balance" = "Batas pengeluaran, bukan saldo";
 
-"Color pace" = "Warnai laju penggunaan";
-"Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Hijau saat penggunaan lebih lambat dari laju perkiraan (cadangan); merah saat lebih cepat (risiko kuota habis lebih awal).";
+"Color Pace Indicator" = "Warnai laju penggunaan";
+"Green pace indicator when behind pace, red when ahead of pace (risk of running out early)" = "Hijau saat penggunaan lebih lambat dari laju perkiraan (cadangan); merah saat lebih cepat (risiko kuota habis lebih awal).";
 "%@ weekly" = "%@ mingguan";

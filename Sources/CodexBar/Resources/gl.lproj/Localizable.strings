@@ -1546,6 +1546,6 @@
 "%@ (unavailable)" = "%@ (non dispoñible)";
 "Spending cap, not balance" = "Límite de gasto, non saldo";
 
-"Color pace" = "Colorear o ritmo";
-"Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Verde cando o uso vai por debaixo do ritmo previsto (reserva); vermello cando vai por riba (risco de esgotar a cota antes de tempo).";
+"Color Pace Indicator" = "Colorear o ritmo";
+"Green pace indicator when behind pace, red when ahead of pace (risk of running out early)" = "Verde cando o uso vai por debaixo do ritmo previsto (reserva); vermello cando vai por riba (risco de esgotar a cota antes de tempo).";
 "%@ weekly" = "%@ semanal";

@@ -18,6 +18,9 @@ struct MenuBarPane: View {
     }
 
     var body: some View {
+        let paceColorSubtitle = L(
+            "Green pace indicator when behind pace, red when ahead of pace (risk of running out early)")
+
         Form {
             Section {
                 SettingsMenuPicker(
@@ -39,19 +42,18 @@ struct MenuBarPane: View {
                             + L("menu_bar_inactive_display_contrast_subtitle"))
                 }
                 .disabled(!Self.inactiveDisplayContrastAvailable(for: self.settings.menuBarIconStyle))
+
+                Toggle(isOn: self.$settings.menuBarColorPace) {
+                    SettingsRowLabel(
+                        L("Color Pace Indicator"),
+                        subtitle: paceColorSubtitle)
+                }
+                .disabled(self.settings.menuBarIconStyle != .iconAndPercent)
             } header: {
                 Text(L("section_icon"))
             }
 
             Section {
-                Toggle(isOn: self.$settings.menuBarColorPace) {
-                    SettingsRowLabel(
-                        L("Color pace"),
-                        subtitle: L(
-                            "Green when usage is behind pace (reserve); red when ahead (risk of running out early)."))
-                }
-                .disabled(self.settings.menuBarIconStyle != .iconAndPercent)
-
                 MenuBarLayoutEditor(settings: self.settings, store: self.store)
                     .disabled(self.settings.menuBarIconStyle != .iconAndPercent)
             } header: {

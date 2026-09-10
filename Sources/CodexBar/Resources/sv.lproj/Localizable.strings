@@ -1546,6 +1546,6 @@
 "%@ (unavailable)" = "%@ (inte tillgänglig)";
 "Spending cap, not balance" = "Utgiftstak, inte saldo";
 
-"Color pace" = "Färglägg förbrukningstakten";
-"Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Grönt när förbrukningen ligger under förväntad takt (reserv); rött när den ligger över (risk att kvoten tar slut i förtid).";
+"Color Pace Indicator" = "Färglägg förbrukningstakten";
+"Green pace indicator when behind pace, red when ahead of pace (risk of running out early)" = "Grönt när förbrukningen ligger under förväntad takt (reserv); rött när den ligger över (risk att kvoten tar slut i förtid).";
 "%@ weekly" = "%@ per vecka";

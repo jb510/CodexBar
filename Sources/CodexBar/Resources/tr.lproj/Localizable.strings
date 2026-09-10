@@ -1549,6 +1549,6 @@
 "%@ (unavailable)" = "%@ (kullanılamıyor)";
 "Spending cap, not balance" = "Harcama sınırı, bakiye değil";
 
-"Color pace" = "Kullanım hızını renklendir";
-"Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Kullanım beklenen hızın gerisindeyse yeşil (rezerv); ilerisindeyse kırmızı (kotanın erken tükenme riski).";
+"Color Pace Indicator" = "Kullanım hızını renklendir";
+"Green pace indicator when behind pace, red when ahead of pace (risk of running out early)" = "Kullanım beklenen hızın gerisindeyse yeşil (rezerv); ilerisindeyse kırmızı (kotanın erken tükenme riski).";
 "%@ weekly" = "%@ haftalık";
