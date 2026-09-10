@@ -502,7 +502,6 @@
 "provider_accent_color_reset" = "Gunakan bawaan";
 "quota_warnings_title" = "Peringatan kuota";
 "quota_warning_session" = "sesi";
-"quota_warning_session_capitalized" = "Sesi";
 "quota_warning_weekly" = "mingguan";
 "quota_warning_weekly_capitalized" = "Mingguan";
 "quota_warning_notification_title" = "%1$@ kuota %2$@ rendah";
@@ -1545,7 +1544,12 @@
 "menu_bar_layout_conditional_default_session_spent" = "Sesi hampir habis";
 "menu_bar_layout_conditional_default_either_high" = "Sesi atau mingguan sedang tinggi";
 "menu_bar_layout_conditional_default_scoped_weekly" = "Mingguan per model di atas 60%";
+"Visible usage items" = "Item penggunaan yang terlihat";
+"Restore Defaults" = "Pulihkan Default";
+"Choose which usage rows appear in this provider's menu, Settings preview, and Overview." = "Pilih baris penggunaan yang muncul di menu penyedia ini, pratinjau Pengaturan, dan Ringkasan.";
+"%@ (unavailable)" = "%@ (tidak tersedia)";
 "Spending cap, not balance" = "Batas pengeluaran, bukan saldo";
 
 "Color pace" = "Warnai laju penggunaan";
 "Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Hijau saat penggunaan lebih lambat dari laju perkiraan (cadangan); merah saat lebih cepat (risiko kuota habis lebih awal).";
+"%@ weekly" = "%@ mingguan";

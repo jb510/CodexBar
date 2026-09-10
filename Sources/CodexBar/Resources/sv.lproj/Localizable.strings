@@ -516,7 +516,6 @@
 "provider_accent_color_reset" = "Använd standard";
 "quota_warnings_title" = "Kvotvarningar";
 "quota_warning_session" = "session";
-"quota_warning_session_capitalized" = "Session";
 "quota_warning_weekly" = "veckokvot";
 "quota_warning_weekly_capitalized" = "Veckokvot";
 "quota_warning_notification_title" = "%1$@ %2$@-kvot låg";
@@ -1541,7 +1540,12 @@
 "menu_bar_layout_conditional_default_session_spent" = "Sessionen nästan förbrukad";
 "menu_bar_layout_conditional_default_either_high" = "Session eller vecka ligger högt";
 "menu_bar_layout_conditional_default_scoped_weekly" = "Modellvecka över 60 % använt";
+"Visible usage items" = "Synliga användningsposter";
+"Restore Defaults" = "Återställ standardvärden";
+"Choose which usage rows appear in this provider's menu, Settings preview, and Overview." = "Välj vilka användningsrader som visas i den här leverantörens meny, förhandsvisningen i Inställningar och Översikt.";
+"%@ (unavailable)" = "%@ (inte tillgänglig)";
 "Spending cap, not balance" = "Utgiftstak, inte saldo";
 
 "Color pace" = "Färglägg förbrukningstakten";
 "Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Grönt när förbrukningen ligger under förväntad takt (reserv); rött när den ligger över (risk att kvoten tar slut i förtid).";
+"%@ weekly" = "%@ per vecka";

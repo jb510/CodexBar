@@ -1006,6 +1006,13 @@ extension CostUsageStoreTests {
 
 extension CostUsageStoreTests {
     @Test(arguments: [
+        "c4fa7db2cf54bc41",
+        "ca4bc3875600536f",
+        "7f00691fa96c78d1",
+        "9ca89383b9957b07",
+        "ba2eca901de4c53d",
+        "9547dc9d7b7675f6", // Released in 0.56.7.
+        "2590d36e1cc4a2ea",
         "edd0a6ad56c0e4e7",
         "f043ae98075c8e4d",
         "e3fca1e6d81137d6",
@@ -1027,6 +1034,13 @@ extension CostUsageStoreTests {
         let fixture = try StoreFixture()
         defer { fixture.remove() }
         #expect(CostUsageStore.compatiblePredecessorParserHashes == [
+            "c4fa7db2cf54bc41",
+            "ca4bc3875600536f",
+            "7f00691fa96c78d1",
+            "9ca89383b9957b07",
+            "ba2eca901de4c53d",
+            "9547dc9d7b7675f6",
+            "2590d36e1cc4a2ea",
             "edd0a6ad56c0e4e7",
             "f043ae98075c8e4d",
             "e3fca1e6d81137d6",

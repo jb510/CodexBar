@@ -184,12 +184,15 @@ interface CodexBarPluginContext {
   log(...values: unknown[]): void;
   pct(used: number, limit: number): number;
   amountFromPercent(percent: number, limit: number): number;
+  isDetailLabel(value: unknown): boolean;
 }
 
 interface CodexBarProviderDefinition {
   id: string;
   name: string;
   icon?: { monogram?: string; tint?: string };
+  /** Shows this plugin as its own provider-switcher tab. */
+  topLevel?: boolean;
   endpoints: CodexBarEndpoint[];
   auth?: CodexBarAuth;
   settings: CodexBarSetting[];

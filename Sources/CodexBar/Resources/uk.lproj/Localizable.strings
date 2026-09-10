@@ -516,7 +516,6 @@
 "provider_accent_color_reset" = "Використовувати типовий";
 "quota_warnings_title" = "Попередження про квоту";
 "quota_warning_session" = "сесії";
-"quota_warning_session_capitalized" = "Сесія";
 "quota_warning_weekly" = "щотижня";
 "quota_warning_weekly_capitalized" = "Щотижня";
 "quota_warning_notification_title" = "%1$@ %2$@ квота низька";
@@ -1542,7 +1541,12 @@
 "menu_bar_layout_conditional_default_session_spent" = "Сесія майже вичерпана";
 "menu_bar_layout_conditional_default_either_high" = "Сесія або тиждень на високому рівні";
 "menu_bar_layout_conditional_default_scoped_weekly" = "Тижневе вікно моделі понад 60 %";
+"Visible usage items" = "Видимі елементи використання";
+"Restore Defaults" = "Відновити типові значення";
+"Choose which usage rows appear in this provider's menu, Settings preview, and Overview." = "Виберіть, які рядки використання відображатимуться в меню цього постачальника, попередньому перегляді налаштувань і огляді.";
+"%@ (unavailable)" = "%@ (недоступний)";
 "Spending cap, not balance" = "Ліміт витрат, не баланс";
 
 "Color pace" = "Кольорова індикація темпу";
 "Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Зелений — витрати нижчі за очікуваний темп (є запас); червоний — вищі (ризик дострокового вичерпання квоти).";
+"%@ weekly" = "%@ за тиждень";

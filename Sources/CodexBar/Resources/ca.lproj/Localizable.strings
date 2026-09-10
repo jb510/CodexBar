@@ -498,7 +498,6 @@
 "provider_accent_color_reset" = "Usa el valor predeterminat";
 "quota_warnings_title" = "Avisos de quota";
 "quota_warning_session" = "sessió";
-"quota_warning_session_capitalized" = "Sessió";
 "quota_warning_weekly" = "setmanal";
 "quota_warning_weekly_capitalized" = "Setmanal";
 "quota_warning_warn_at" = "Aviseu al";
@@ -1544,7 +1543,12 @@
 "menu_bar_layout_conditional_default_session_spent" = "Sessió gairebé esgotada";
 "menu_bar_layout_conditional_default_either_high" = "Sessió o setmana en nivell alt";
 "menu_bar_layout_conditional_default_scoped_weekly" = "Setmanal amb àmbit per damunt del 60%";
+"Visible usage items" = "Elements d'ús visibles";
+"Restore Defaults" = "Restaura els valors predeterminats";
+"Choose which usage rows appear in this provider's menu, Settings preview, and Overview." = "Trieu quines files d'ús es mostren al menú d'aquest proveïdor, a la previsualització de Configuració i a la vista general.";
+"%@ (unavailable)" = "%@ (no disponible)";
 "Spending cap, not balance" = "Límit de despesa, no saldo";
 
 "Color pace" = "Acoloreix el ritme";
 "Green when usage is behind pace (reserve); red when ahead (risk of running out early)." = "Verd quan l’ús va per sota del ritme previst (reserva); vermell quan va per sobre (risc d’esgotar la quota abans d’hora).";
+"%@ weekly" = "%@ setmanal";
